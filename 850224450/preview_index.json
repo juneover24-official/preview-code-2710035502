@@ -1,7 +1,7 @@
 {
   "qq_number": "2710035502",
   "group_number": "850224450",
-  "updated_at": "2026-07-03T03:15:49+00:00",
+  "updated_at": "2026-07-03T03:15:55+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -2420,12 +2420,6 @@
       "file": "喵系宅妹安卓脆.bds",
       "thumb": "喵系宅妹安卓脆.bds_py_26_light_thumb.png",
       "full": "喵系宅妹安卓脆.bds_py_26_light_thumb.png"
-    },
-    {
-      "name": "名字不建议加多余的符号",
-      "file": "讨厌加班iOS脆.bdi",
-      "thumb": "讨厌加班iOS脆.bdi_py_26_light_thumb.png",
-      "full": "讨厌加班iOS脆.bdi_py_26_light_thumb.png"
     }
   ]
 }
