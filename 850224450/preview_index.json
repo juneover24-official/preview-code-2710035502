@@ -1,7 +1,7 @@
 {
   "qq_number": "2710035502",
   "group_number": "850224450",
-  "updated_at": "2026-07-04T13:47:04+00:00",
+  "updated_at": "2026-07-04T13:47:14+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -2474,6 +2474,12 @@
       "file": "筱の元气miku懒羊羊iOS脆.bdi",
       "thumb": "筱の元气miku懒羊羊iOS脆.bdi_py_26_light_thumb.png",
       "full": "筱の元气miku懒羊羊iOS脆.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "vx：ioiiiiiiiiiiiioi",
+      "file": "筱の元气miku懒羊羊iOS.bdi",
+      "thumb": "筱の元气miku懒羊羊iOS.bdi_py_26_light_thumb.png",
+      "full": "筱の元气miku懒羊羊iOS.bdi_py_26_light_thumb.png"
     }
   ]
 }
