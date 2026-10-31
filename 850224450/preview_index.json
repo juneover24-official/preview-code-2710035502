@@ -1,7 +1,7 @@
 {
   "qq_number": "2710035502",
   "group_number": "850224450",
-  "updated_at": "2026-07-04T14:38:09+00:00",
+  "updated_at": "2026-10-31T14:52:25+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -2498,6 +2498,12 @@
       "file": "筱の紫发猫猫iOS闷.bdi",
       "thumb": "筱の紫发猫猫iOS闷.bdi_py_26_light_thumb.png",
       "full": "筱の紫发猫猫iOS闷.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "慕马的来杯荔枝苹果冰",
+      "file": "来杯荔枝苹果冰1.bdi",
+      "thumb": "来杯荔枝苹果冰1.bdi_py_26_light_thumb.png",
+      "full": "来杯荔枝苹果冰1.bdi_py_26_light_thumb.png"
     }
   ]
 }
