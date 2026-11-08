@@ -1,7 +1,7 @@
 {
   "qq_number": "2710035502",
   "group_number": "850224450",
-  "updated_at": "2026-10-31T14:52:36+00:00",
+  "updated_at": "2026-11-08T17:31:15+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -2510,6 +2510,12 @@
       "file": "来杯荔枝苹果冰1.bdi",
       "thumb": "来杯荔枝苹果冰1.bdi_py_26_light_thumb.png",
       "full": "来杯荔枝苹果冰1.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "妄念曲.bdi",
+      "thumb": "妄念曲.bdi_py_26_light_thumb.png",
+      "full": "妄念曲.bdi_py_26_light_thumb.png"
     }
   ]
 }
