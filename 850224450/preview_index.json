@@ -1,7 +1,7 @@
 {
   "qq_number": "2710035502",
   "group_number": "850224450",
-  "updated_at": "2026-12-10T10:34:26+00:00",
+  "updated_at": "2026-12-10T10:42:38+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -2537,6 +2537,12 @@
       "thumb": "霓虹遗梦录粉.bds_py_26_light_thumb.png",
       "full": "霓虹遗梦录粉.bds_py_26_light_thumb.png",
       "file_id": "20b916c5937b04f72156bfceac7e9a07"
+    },
+    {
+      "name": "霓虹遗梦录蓝",
+      "file": "霓虹遗梦录蓝.bds",
+      "thumb": "霓虹遗梦录蓝.bds_py_26_light_thumb.png",
+      "full": "霓虹遗梦录蓝.bds_py_26_light_thumb.png"
     }
   ]
 }
