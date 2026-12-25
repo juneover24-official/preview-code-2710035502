@@ -1,7 +1,7 @@
 {
   "qq_number": "2710035502",
   "group_number": "850224450",
-  "updated_at": "2026-12-25T06:57:52+00:00",
+  "updated_at": "2026-12-25T06:58:17+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -2581,6 +2581,12 @@
       "file": "娇花阴安卓.bds",
       "thumb": "娇花阴安卓.bds_py_26_light_thumb.png",
       "full": "娇花阴安卓.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "旧窗花",
+      "file": "旧窗花安卓.bds",
+      "thumb": "旧窗花安卓.bds_py_26_light_thumb.png",
+      "full": "旧窗花安卓.bds_py_26_light_thumb.png"
     }
   ]
 }
